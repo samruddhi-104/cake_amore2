@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CakeA’more, Pune: cakes and desserts</title>
+<meta name="claude:search" content="Concept website for CakeA’more, a Pune cake and dessert brand. Browse a sample dessert gallery, configure a custom cake, fill a gift box and send a WhatsApp enquiry. Editorial cream and chocolate design with scroll animation.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,500&family=DM+Sans:wght@400;600&family=DM+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="load">CakeA’more</div><div id="cur" aria-hidden="true"></div>
+<nav><a class="logo" href="#home">CakeA’more</a>
+<div id="links"><a href="#home">Home</a><a href="#cakes">Our cakes</a><a href="#desserts">Desserts</a><a href="#custom">Custom orders</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#custom">Order now</a><button id="burger" aria-expanded="false">Menu</button></nav>
+
+<section id="home">
+<h1><span><b>Save room</b></span><button id="bite" data-cur="Bite" aria-label="Take a bite"><canvas width="600" height="600"></canvas></button><span><b>for <mark>more.</mark></b></span></h1>
+<div class="float" id="tag" aria-live="polite"><b></b><br><small>Tap to take a bite</small></div>
+<div class="lede"><p>Cakes and desserts from Pune, made with love and finished with a little more.</p><a class="btn" href="#custom">Order now</a></div>
+<a id="spin" href="#desserts" data-cur="Explore">Taste<br>the gallery</a>
+</section>
+
+<section class="strip" id="desserts"><div class="pin"><h2>Pick your <mark>weakness.</mark></h2><div id="track"></div></div></section>
+
+<section id="cakes"><h2>A little slice of <mark>happiness.</mark></h2><div class="pills" id="filters"></div><div id="grid"></div><p><small>Sample menu for this concept. Flavours and availability are confirmed on enquiry.</small></p></section>
+
+<section class="dark" id="custom"><h2>Your celebration.<br><mark>Our creation.</mark></h2>
+<div class="two"><div><div id="opts"></div>
+<label>Message on the cake<input id="msg" maxlength="40" placeholder="Happy birthday, Aai"></label>
+<label>Anything else we should know<textarea id="extra" rows="3" placeholder="Eggless, allergies, colours, theme"></textarea></label></div>
+<div class="summary" aria-live="polite"><div id="preview"></div><h3>Your cake</h3><dl id="sum"></dl><p><small>Price is shared on enquiry. Sending this does not place an order.</small></p><a class="btn" id="wa" target="_blank" rel="noopener">Let’s create your cake →</a></div></div></section>
+
+<section><h2>Sweet words.<br><mark>Sweeter memories.</mark></h2><div class="wall" id="wall"></div></section>
+
+<section id="gift"><div class="two"><div>
+<h2>Good things come in <mark>beautiful boxes.</mark></h2>
+<p>Tap a dessert to put it in the box. Tap it inside the box to take it out.</p>
+<div id="picks"></div></div>
+<div><div class="lid" aria-hidden="true"></div><div id="box"></div>
+<div class="boxfoot"><span class="mono" id="count" aria-live="polite"></span><span>Price shared on enquiry</span></div>
+<div class="pills"><a class="btn" id="giftwa" target="_blank" rel="noopener">Enquire about this box →</a><a class="btn ghost" href="#cakes">Just browsing the menu</a></div></div></div></section>
+
+<section><h2>Straight from the <mark>feed.</mark></h2><div class="insta"><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Strawberry Nutella cookie tin" src="images/photo-22.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="The Cloud Cake" src="images/photo-23.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Chocolate hazelnut square cake with a CakeA’more bag" src="images/photo-24.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Box of walnut and chocolate brownies" src="images/photo-25.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Mini cookie tin" src="images/photo-26.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Heart-shaped vintage cake" src="images/photo-27.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Tiramisu ribbon cake with a red bow" src="images/photo-28.webp"></a><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/" data-cur="View"><img loading="lazy" width="520" height="520" alt="Floral cake with mixed fruit filling" src="images/photo-29.webp"></a></div><br><a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/">Follow @cakeamorepune</a></section>
+
+<section class="dark" id="contact"><h2><span data-x="1">Life is short.</span><span data-x="-1"><mark>Eat the cake.</mark></span></h2>
+<div><a class="btn" href="#custom">Order Something Sweet →</a></div>
+<footer><b class="logo">CakeA’more</b><span>Pune</span><a target="_blank" rel="noopener" href="https://www.instagram.com/cakeamorepune/">Instagram</a><a id="wafoot" target="_blank" rel="noopener">WhatsApp</a><small>Website concept. Some images are placeholders, not CakeA’more products.</small></footer></section>
+
+<dialog id="dlg"><div id="dbody"></div><br><a class="btn" id="dwa" target="_blank" rel="noopener">Enquire on WhatsApp</a> <button class="btn" id="close">Close</button></dialog>
+
+<script src="js/food.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
